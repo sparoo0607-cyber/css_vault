@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --cv-paper: #F5F4F0;
+  --cv-surface: #FFFFFF;
+  --cv-subtle: #ECEAE4;
+  --cv-border: #E0DDD5;
+  --cv-ink: #151515;
+  --cv-muted: #6E6D68;
+  --cv-coral: #F04E3E;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--cv-paper);
+  color: var(--cv-ink);
+  margin: 0;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+code, pre, .font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Minimal editorial scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F4F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CFCBC2;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #151515;
+}
+
+/* Editorial Prism.js Light Theme */
+pre[class*="language-"],
+code[class*="language-"] {
+  color: #151515;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  text-shadow: none;
+  direction: ltr;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  tab-size: 2;
+  hyphens: none;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #8A8882;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #6E6D68;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #D93829;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #151515;
+  font-weight: 500;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+  color: #52514D;
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #C43A2C;
+}
+
+.token.function,
+.token.class-name {
+  color: #151515;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #F04E3E;
+}
+
+/* Dark code surface variant */
+.code-theme-dark pre[class*="language-"],
+.code-theme-dark code[class*="language-"] {
+  color: #F1EFEA;
+}
+
+.code-theme-dark .token.comment {
+  color: #8C8980;
+}
+
+.code-theme-dark .token.punctuation {
+  color: #A8A59C;
+}
+
+.code-theme-dark .token.property,
+.code-theme-dark .token.tag,
+.code-theme-dark .token.number {
+  color: #FF7868;
+}
+
+.code-theme-dark .token.selector,
+.code-theme-dark .token.attr-name,
+.token.string {
+  color: #F5F4F0;
+}
+
+.code-theme-dark .token.atrule,
+.code-theme-dark .token.attr-value,
+.code-theme-dark .token.keyword {
+  color: #FFA094;
+}
+
+.code-theme-dark .token.function,
+.code-theme-dark .token.class-name {
+  color: #FFFFFF;
+}
