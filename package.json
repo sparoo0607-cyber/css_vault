@@ -16,6 +16,7 @@
     "@codemirror/theme-one-dark": "^6.1.2",
     "@codemirror/view": "^6.36.5",
     "@uiw/react-codemirror": "^4.23.10",
+    "@vercel/analytics": "^2.0.1",
     "framer-motion": "^12.4.7",
     "jszip": "^3.10.1",
     "lucide-react": "^0.475.0",

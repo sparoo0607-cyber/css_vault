@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import { VaultProvider, useVault } from './context/VaultContext';
 import { MainLayout } from './layouts/MainLayout';
 import { HomePage } from './pages/HomePage';
@@ -57,6 +58,7 @@ export const App: React.FC = () => {
       <VaultProvider>
         <AppShell />
       </VaultProvider>
+      <Analytics />
     </BrowserRouter>
   );
 };
